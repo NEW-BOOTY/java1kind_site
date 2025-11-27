@@ -1,0 +1,536 @@
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+ *
+ * File: index.html
+ * Purpose: Primary public home page for JAVA1KIND™ (java1kind.org)
+ * Deployment: Place at the root of your Cloudflare Pages project or web root.
+ * Notes:
+ *   - Designed to sit alongside:
+ *       - enterprise-os.html  (Enterprise-OS™ overview)
+ *       - government.html     (Government & Defense landing)
+ *       - enterprise_os-dash.html (Enterprise-OS™ dashboard preview)
+ *   - Uses Tailwind CSS via CDN – no build step required.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAVA1KIND™ — Original Enterprise Java, Security & Automation IP by Devin B. Royal</title>
+    <meta name="description" content="JAVA1KIND™ is the home of original, enterprise-grade Java frameworks and security automation IP by Devin B. Royal, including Enterprise-OS™, certificate authorities, and government-ready zero-telemetry systems." />
+    <meta name="keywords" content="JAVA1KIND, Devin B. Royal, Enterprise OS, Enterprise-OS, Java security, automation, zero telemetry, government, defense, OEM licensing" />
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="JAVA1KIND™ — Enterprise Java, Security & Automation IP" />
+    <meta property="og:description" content="Original, closed-source, zero-telemetry automation and security frameworks authored by Devin B. Royal." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://java1kind.pages.dev/" />
+    <meta property="og:image" content="Enterprise-OS.png" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        j1kBg: '#020617',        // slate-950 base
+                        j1kPanel: '#020819',
+                        j1kAccent: '#f97316',    // Java-orange accent
+                        j1kAccentSoft: '#fb923c',
+                        j1kRed: '#ef4444',
+                        j1kBorder: '#1f2937'
+                    },
+                    fontFamily: {
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'Segoe UI', 'Roboto', 'sans-serif']
+                    },
+                    boxShadow: {
+                        j1k: '0 18px 45px rgba(0,0,0,0.85)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Favicon placeholder (replace with your own if desired) -->
+    <link rel="icon" href="data:,">
+</head>
+<body class="bg-j1kBg text-slate-100 font-sans antialiased">
+
+<!-- Background glow -->
+<div class="pointer-events-none fixed inset-0 bg-gradient-to-b from-slate-900/60 via-j1kBg to-black opacity-90 -z-10"></div>
+<div class="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top,_rgba(251,146,60,0.15),_transparent_55%)] -z-10"></div>
+
+<!-- Page shell -->
+<div class="min-h-screen max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col gap-10">
+
+    <!-- Top nav -->
+    <header class="flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+            <!-- JAVA1KIND logo (rename file to java1kind-logo.png or adjust src) -->
+            <img src="JAVA1KIND_Logo.png" alt="JAVA1KIND Duke logo" class="w-11 h-11 drop-shadow-lg" loading="lazy" />
+            <div>
+                <div class="text-xs uppercase tracking-[0.28em] text-slate-400">
+                    JAVA1KIND™
+                </div>
+                <div class="text-sm text-slate-300">
+                    Original Enterprise Java & Security Frameworks
+                </div>
+            </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-8 text-xs font-medium tracking-[0.22em] uppercase text-slate-400">
+            <a href="#portfolio" class="hover:text-j1kAccent transition">Portfolio</a>
+            <!-- NEW: direct Projects link -->
+            <a href="projects/index.html" class="hover:text-j1kAccent transition">Projects</a>
+            <a href="#enterprise-os" class="hover:text-j1kAccent transition">Enterprise-OS™</a>
+            <a href="#licensing" class="hover:text-j1kAccent transition">Licensing</a>
+            <a href="#govdef" class="hover:text-j1kAccent transition">Government</a>
+            <a href="#contact" class="hover:text-j1kAccent transition">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <main class="flex-1 flex flex-col gap-14 pb-12">
+        <section class="grid lg:grid-cols-[1.4fr,1.1fr] gap-10 items-start">
+            <!-- Hero copy -->
+            <div class="space-y-7">
+                <div class="inline-flex items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/5 px-4 py-1.5 text-[0.66rem] font-semibold tracking-[0.26em] uppercase text-amber-200">
+                    <span class="inline-block h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_15px_rgba(52,211,153,0.8)]"></span>
+                    Zero-Telemetry • Closed-Source • Java-First
+                </div>
+
+                <div class="space-y-4">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight">
+                        One Creator. One Registry.<br class="hidden sm:block">
+                        <span class="text-j1kAccent">Enterprise-Grade Java IP</span><br>
+                        for Security-Critical Environments.
+                    </h1>
+                    <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
+                        JAVA1KIND™ is the private vault for original, production-ready Java frameworks,
+                        encryption systems, and automation engines authored by
+                        <span class="font-semibold text-slate-100">Devin&nbsp;B.&nbsp;Royal</span>.
+                        No telemetry, no OSS dependency chain, and no reused code from anyone else.
+                    </p>
+                </div>
+
+                <!-- Hero CTA row -->
+                <div class="flex flex-col sm:flex-row gap-4 sm:items-center">
+                    <a href="enterprise-os.html"
+                       class="inline-flex items-center justify-center rounded-full bg-j1kAccent px-7 py-3 text-[0.8rem] sm:text-xs font-semibold uppercase tracking-[0.22em] text-black shadow-j1k hover:bg-j1kAccentSoft transition">
+                        View Enterprise-OS™ Overview
+                    </a>
+                    <a href="mailto:devin-royal@java1kind.org?subject=JAVA1KIND%20Licensing%20%2F%20Acquisition%20Inquiry"
+                       class="inline-flex items-center justify-center rounded-full border border-slate-600 bg-black/20 px-7 py-3 text-[0.8rem] sm:text-xs font-semibold uppercase tracking-[0.22em] text-slate-200 hover:border-j1kAccent hover:text-j1kAccent transition">
+                        Request Licensing Call
+                    </a>
+                </div>
+
+                <!-- Hero meta -->
+                <div class="grid sm:grid-cols-3 gap-4 text-xs">
+                    <div class="rounded-xl border border-j1kBorder bg-black/30 px-4 py-3">
+                        <div class="text-[0.65rem] tracking-[0.25em] uppercase text-slate-500">Primary Stack</div>
+                        <div class="mt-1 font-semibold text-slate-100">
+                            Java • Security • Automation
+                        </div>
+                    </div>
+                    <div class="rounded-xl border border-j1kBorder bg-black/30 px-4 py-3">
+                        <div class="text-[0.65rem] tracking-[0.25em] uppercase text-slate-500">Deployment</div>
+                        <div class="mt-1 font-semibold text-slate-100">
+                            Offline • Air-Gap • OEM
+                        </div>
+                    </div>
+                    <div class="rounded-xl border border-j1kBorder bg-black/30 px-4 py-3">
+                        <div class="text-[0.65rem] tracking-[0.25em] uppercase text-slate-500">Engagement</div>
+                        <div class="mt-1 font-semibold text-slate-100">
+                            Direct with Architect
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual / dashboard -->
+            <aside class="relative">
+                <div class="rounded-3xl border border-amber-500/20 bg-gradient-to-b from-slate-900/80 via-black/80 to-black/95 shadow-j1k overflow-hidden">
+                    <div class="border-b border-slate-800/80 px-4 py-2 flex items-center justify-between text-[0.7rem] text-slate-400">
+                        <div class="flex items-center gap-1.5">
+                            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+                            <span>root@java1kind • portfolio</span>
+                        </div>
+                        <span>Enterprise-OS™ dashboard preview</span>
+                    </div>
+                    <div class="p-4 sm:p-5">
+                        <!-- Enterprise-OS logo (optional) -->
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <div class="flex items-center gap-3">
+                                <img src="ENTERPRISE OS™ logo.png" alt="Enterprise-OS logo" class="w-9 h-9 rounded-lg bg-black/40 border border-slate-700/70 object-contain" loading="lazy" />
+                                <div>
+                                    <div class="text-[0.7rem] tracking-[0.2em] uppercase text-slate-400">
+                                        Enterprise-OS™
+                                    </div>
+                                    <div class="text-sm font-semibold text-slate-100">
+                                        Zero-Telemetry Automation Framework
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="enterprise_os-dash.html"
+                               class="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1 text-[0.7rem] text-slate-300 hover:border-j1kAccent hover:text-j1kAccent transition">
+                                Open Live Dash Preview
+                                <span class="text-xs">↗</span>
+                            </a>
+                        </div>
+
+                        <div class="relative rounded-2xl border border-slate-700/80 bg-black/70 overflow-hidden">
+                            <!-- Use the Enterprise-OS dashboard image -->
+                            <img src="Enterprise-OS.png" alt="Enterprise-OS governance dashboard" class="w-full h-52 sm:h-64 object-cover object-center opacity-95" loading="lazy" />
+                        </div>
+
+                        <p class="mt-3 text-[0.75rem] text-slate-400 leading-relaxed">
+                            Enterprise-OS™ is a closed-source, zero-telemetry automation and governance engine
+                            built for high-security enterprises, OEMs, and government programs that cannot rely
+                            on cloud-dependent tools or uncontrolled OSS dependency chains.
+                        </p>
+
+                        <div class="mt-3 flex flex-wrap gap-2 text-[0.65rem] text-slate-300">
+                            <span class="rounded-full border border-slate-700 bg-black/60 px-3 py-1">NIST / CIS aligned</span>
+                            <span class="rounded-full border border-slate-700 bg-black/60 px-3 py-1">Air-gap &amp; SCIF ready</span>
+                            <span class="rounded-full border border-slate-700 bg-black/60 px-3 py-1">OEM &amp; Government licensing</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Portfolio tiles -->
+        <section id="portfolio" class="space-y-6">
+            <div class="flex items-end justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-semibold">
+                        The JAVA1KIND™ Portfolio
+                    </h2>
+                    <p class="mt-1 text-xs sm:text-sm text-slate-400 max-w-xl">
+                        Every artifact is authored, owned, and supported directly by
+                        <span class="font-semibold text-slate-200">Devin&nbsp;Benard&nbsp;Royal</span>.
+                        No telemetry, no recycled frameworks, and no third-party agenda.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Existing 4 cards (unchanged) -->
+            <div class="grid md:grid-cols-2 gap-5">
+                <!-- Enterprise-OS portal card -->
+                <a id="enterprise-os"
+                   href="enterprise-os.html"
+                   class="group rounded-2xl border border-j1kBorder bg-gradient-to-b from-slate-900/80 via-black/80 to-black/95 p-5 flex flex-col gap-3 hover:border-j1kAccent hover:shadow-j1k transition">
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <div class="text-[0.7rem] tracking-[0.26em] uppercase text-slate-500">
+                                Framework
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-50">
+                                Enterprise-OS™ – Zero-Telemetry Automation OS
+                            </h3>
+                        </div>
+                        <span class="text-xs text-j1kAccent group-hover:translate-x-0.5 transition">
+                            View Overview ↗
+                        </span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Primary flagship: a fully offline, closed-source automation and governance layer
+                        for enterprises, OEMs, and mission-critical environments that reject SaaS-bound tooling.
+                    </p>
+                    <div class="mt-1 flex flex-wrap gap-2 text-[0.68rem] text-slate-300">
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Zero-telemetry runtime</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">No OSS dependency chain</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Commercial • OEM • Gov</span>
+                    </div>
+                </a>
+
+                <!-- Government & Defense card -->
+                <a id="govdef"
+                   href="government.html"
+                   class="group rounded-2xl border border-j1kBorder bg-gradient-to-b from-slate-900/80 via-black/80 to-black/95 p-5 flex flex-col gap-3 hover:border-emerald-400/70 hover:shadow-j1k transition">
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <div class="text-[0.7rem] tracking-[0.26em] uppercase text-slate-500">
+                                Government &amp; Defense
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-50">
+                                Enterprise-OS™ for Government &amp; Defense
+                            </h3>
+                        </div>
+                        <span class="text-xs text-emerald-300 group-hover:translate-x-0.5 transition">
+                            SCIF / CUI Addendum ↗
+                        </span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        A dedicated narrative and engagement model for federal agencies, DoD programs,
+                        and cleared integrators that need tightly-controlled COTS automation frameworks
+                        with no hidden network behavior.
+                    </p>
+                    <div class="mt-1 flex flex-wrap gap-2 text-[0.68rem] text-slate-300">
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">NIST 800-53 / 800-171 aligned</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Air-gap &amp; SCIF patterns</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">COTS, not GOTS</span>
+                    </div>
+                </a>
+
+                <!-- Dashboard preview card -->
+                <a href="enterprise_os-dash.html"
+                   class="group rounded-2xl border border-j1kBorder bg-gradient-to-b from-slate-900/80 via-black/80 to-black/95 p-5 flex flex-col gap-3 hover:border-sky-400/70 hover:shadow-j1k transition">
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <div class="text-[0.7rem] tracking-[0.26em] uppercase text-slate-500">
+                                Visual
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-50">
+                                Enterprise-OS™ Live Dashboard Concept
+                            </h3>
+                        </div>
+                        <span class="text-xs text-sky-300 group-hover:translate-x-0.5 transition">
+                            Open Preview ↗
+                        </span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        A cinematic, systems-view dashboard that shows how a unified governance OS can
+                        fuse pipelines, license compliance, and security telemetry into one control surface.
+                    </p>
+                </a>
+
+                <!-- ECC CA generator product card -->
+                <a href="https://imnotarobot.gumroad.com/l/uqgnpj"
+                   class="group rounded-2xl border border-j1kBorder bg-gradient-to-b from-slate-900/80 via-black/80 to-black/95 p-5 flex flex-col gap-3 hover:border-j1kRed hover:shadow-j1k transition"
+                   target="_blank" rel="noopener">
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <div class="text-[0.7rem] tracking-[0.26em] uppercase text-slate-500">
+                                Product
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-50">
+                                ECC Certificate Authority Generator (Java)
+                            </h3>
+                        </div>
+                        <span class="text-xs text-j1kRed group-hover:translate-x-0.5 transition">
+                            Secure Store Page ↗
+                        </span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        A complete enterprise-grade ECC Certificate Authority generator, including
+                        root and intermediate CA issuance, CRLs, and OCSP stub responder – packaged
+                        for offline, zero-telemetry environments.
+                    </p>
+                    <div class="mt-1 flex flex-wrap gap-2 text-[0.68rem] text-slate-300">
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Java-only implementation</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Offline, air-gap ready</span>
+                        <span class="rounded-full border border-slate-700 bg-black/70 px-3 py-1">Source + artifacts bundle</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- NEW: Projects preview section -->
+            <div id="projects-home" class="space-y-4 border-t border-slate-800 pt-8 mt-8">
+                <div class="flex items-center justify-between gap-4">
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-semibold">
+                            JAVA1KIND™ Project Library
+                        </h3>
+                        <p class="mt-1 text-xs sm:text-sm text-slate-400 max-w-2xl">
+                            Beyond Enterprise-OS™, JAVA1KIND™ includes a growing library of original operating systems,
+                            security engines, quantum tools, AI services, and cryptographic frameworks — each with its own
+                            dedicated project page.
+                        </p>
+                    </div>
+                    <div class="hidden sm:block">
+                        <a href="projects/index.html"
+                           class="inline-flex items-center justify-center rounded-full bg-j1kAccent px-5 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-black hover:bg-j1kAccentSoft transition">
+                            View All Projects
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3 project preview cards, images from projects/assets/img/ -->
+                <div class="grid sm:grid-cols-3 gap-6 pt-2">
+                    <a href="projects/virtualos.html"
+                       class="rounded-2xl border border-j1kBorder bg-j1kPanel/80 hover:border-j1kAccent hover:shadow-j1k transition card-hover flex flex-col gap-3 p-4">
+                        <img src="projects/assets/img/virtualos.png"
+                             alt="VirtualOS project preview"
+                             class="rounded-xl object-cover h-32 w-full opacity-95" loading="lazy" />
+                        <div class="space-y-1">
+                            <h4 class="text-sm font-semibold text-slate-50">VirtualOS</h4>
+                            <p class="text-[0.7rem] text-slate-400">
+                                Simulated operating system environment for safe OS experimentation and teaching.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="projects/duke-neuro-os.html"
+                       class="rounded-2xl border border-j1kBorder bg-j1kPanel/80 hover:border-j1kAccent hover:shadow-j1k transition card-hover flex flex-col gap-3 p-4">
+                        <img src="projects/assets/img/duke-neuro-os.png"
+                             alt="DUKEªٱ Neuro-OS project preview"
+                             class="rounded-xl object-cover h-32 w-full opacity-95" loading="lazy" />
+                        <div class="space-y-1">
+                            <h4 class="text-sm font-semibold text-slate-50">DUKEªٱ Neuro-OS</h4>
+                            <p class="text-[0.7rem] text-slate-400">
+                                Neuro-plastic operating system research kernel blending AI, security, and orchestration.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="projects/secure-boot-system.html"
+                       class="rounded-2xl border border-j1kBorder bg-j1kPanel/80 hover:border-j1kAccent hover:shadow-j1k transition card-hover flex flex-col gap-3 p-4">
+                        <img src="projects/assets/img/secure-boot-system.png"
+                             alt="Secure Boot System project preview"
+                             class="rounded-xl object-cover h-32 w-full opacity-95" loading="lazy" />
+                        <div class="space-y-1">
+                            <h4 class="text-sm font-semibold text-slate-50">Secure Boot System</h4>
+                            <p class="text-[0.7rem] text-slate-400">
+                                Boot chain integrity simulator modeling firmware, bootloader, and OS validation.
+                            </p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile-visible button -->
+                <div class="pt-3 sm:hidden">
+                    <a href="projects/index.html"
+                       class="inline-flex items-center justify-center rounded-full bg-j1kAccent px-6 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-black hover:bg-j1kAccentSoft transition w-full text-center">
+                        View All Projects
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Licensing & engagement -->
+        <section id="licensing" class="space-y-5">
+            <div>
+                <h2 class="text-xl sm:text-2xl font-semibold">
+                    Licensing &amp; Engagement
+                </h2>
+                <p class="mt-1 text-xs sm:text-sm text-slate-400 max-w-3xl">
+                    JAVA1KIND™ operates on a direct, relationship-driven licensing model. No click-wrap,
+                    no surprise telemetry, and no black-box “cloud only” clauses — just clear agreements,
+                    clean IP, and measurable value.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-5 text-xs sm:text-sm">
+                <div class="rounded-2xl border border-j1kBorder bg-black/50 p-5">
+                    <div class="text-[0.68rem] tracking-[0.26em] uppercase text-slate-500">
+                        01 • Commercial Enterprise
+                    </div>
+                    <h3 class="mt-2 text-sm font-semibold text-slate-50">
+                        On-Prem &amp; Regulated Workloads
+                    </h3>
+                    <ul class="mt-3 space-y-2 text-slate-300">
+                        <li>• Enterprise-wide automation &amp; governance deployments.</li>
+                        <li>• Zero-telemetry, on-prem-only installation terms.</li>
+                        <li>• Multi-year licensing with support &amp; update options.</li>
+                    </ul>
+                </div>
+
+                <div class="rounded-2xl border border-j1kBorder bg-black/50 p-5">
+                    <div class="text-[0.68rem] tracking-[0.26em] uppercase text-slate-500">
+                        02 • Government &amp; Defense
+                    </div>
+                    <h3 class="mt-2 text-sm font-semibold text-slate-50">
+                        COTS for High-Security Programs
+                    </h3>
+                    <ul class="mt-3 space-y-2 text-slate-300">
+                        <li>• Tailored government addenda and risk packets.</li>
+                        <li>• Air-gap, SCIF and CUI-aligned deployment patterns.</li>
+                        <li>• Support for cleared integrator and OEM channels.</li>
+                    </ul>
+                </div>
+
+                <div class="rounded-2xl border border-j1kBorder bg-black/50 p-5">
+                    <div class="text-[0.68rem] tracking-[0.26em] uppercase text-slate-500">
+                        03 • OEM &amp; Strategic
+                    </div>
+                    <h3 class="mt-2 text-sm font-semibold text-slate-50">
+                        Embedded &amp; Acquisition Paths
+                    </h3>
+                    <ul class="mt-3 space-y-2 text-slate-300">
+                        <li>• OEM embedding into platforms, appliances, or tooling.</li>
+                        <li>• Joint go-to-market or white-label programs.</li>
+                        <li>• Full or partial IP acquisition negotiations.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="space-y-4 border-t border-slate-800 pt-6">
+            <h2 class="text-xl sm:text-2xl font-semibold">
+                Direct Contact
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 max-w-3xl">
+                All JAVA1KIND™ artifacts, including Enterprise-OS™ and associated Java frameworks,
+                are owned, authored, and curated by
+                <span class="font-semibold text-slate-100">Devin&nbsp;Benard&nbsp;Royal</span>.
+                For licensing, OEM, government, or acquisition conversations, reach out directly.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 text-xs sm:text-sm">
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 px-5 py-4 flex-1">
+                    <div class="text-[0.68rem] tracking-[0.26em] uppercase text-slate-500">
+                        Primary
+                    </div>
+                    <p class="mt-2 font-semibold text-slate-100">
+                        DEVIN&nbsp;B.&nbsp;ROYAL
+                    </p>
+                    <p class="mt-2 text-slate-300">
+                        Email:
+                        <a href="mailto:devin-royal@java1kind.org" class="underline hover:text-j1kAccent transition">
+                            devin-royal@java1kind.org
+                        </a>
+                        <br>
+                        Alt:
+                        <a href="mailto:DEVIN-ROYAL@PROGRAMMER.NET" class="underline hover:text-j1kAccent transition">
+                            DEVIN-ROYAL@PROGRAMMER.NET
+                        </a>
+                    </p>
+                    <p class="mt-2 text-slate-300">
+                        Phone: (650) 664-0543
+                    </p>
+                </div>
+
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 px-5 py-4 flex-1">
+                    <div class="text-[0.68rem] tracking-[0.26em] uppercase text-slate-500">
+                        Next Step
+                    </div>
+                    <p class="mt-2 text-slate-300">
+                        Send a short description of your environment (enterprise, OEM, or
+                        government), your risk posture, and the problem you want JAVA1KIND™
+                        to solve. A focused technical and licensing discussion can follow.
+                    </p>
+                    <a href="mailto:devin-royal@java1kind.org?subject=JAVA1KIND%20Engagement%20Request"
+                       class="mt-3 inline-flex items-center justify-center rounded-full bg-j1kAccent px-6 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-black hover:bg-j1kAccentSoft transition">
+                        Start the Conversation
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 pt-4 mt-4 pb-4 text-[0.65rem] text-slate-500 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+        <div>
+            © 2025 Devin B. Royal. All Rights Reserved. JAVA1KIND™, Enterprise-OS™, and all related
+            frameworks are proprietary intellectual property.
+        </div>
+        <div class="flex flex-wrap gap-4">
+            <span>Zero-Telemetry • Java-First • Offline-Capable</span>
+        </div>
+    </footer>
+</div>
+
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+-->
+</body>
+</html>

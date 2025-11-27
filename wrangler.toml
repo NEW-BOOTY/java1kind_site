@@ -1,0 +1,11 @@
+name = "java1kind"
+main = "_worker.js"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "."
+
+[[r2_buckets]]
+binding = "JAVA1KIND_ASSETS"
+bucket_name = "java1kindasset"
+
+[ai]
+binding = "AI"

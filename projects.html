@@ -1,0 +1,311 @@
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+ *
+ * File: projects.html
+ * Purpose: JAVA1KIND™ Project Explorer – lists every framework, algorithm, and major project.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>JAVA1KIND™ Project Explorer — Frameworks, Algorithms & Systems</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse the full JAVA1KIND™ portfolio: frameworks, algorithms, operating systems, security tools, AI engines, and research artifacts authored by Devin B. Royal." />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        j1kBg: '#020617',
+                        j1kPanel: '#020819',
+                        j1kAccent: '#f97316',
+                        j1kAccentSoft: '#fb923c',
+                        j1kBorder: '#1f2937'
+                    },
+                    fontFamily: {
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'Segoe UI', 'Roboto', 'sans-serif']
+                    },
+                    boxShadow: {
+                        j1k: '0 18px 45px rgba(0,0,0,0.85)'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-j1kBg text-slate-100 font-sans antialiased">
+
+<div class="pointer-events-none fixed inset-0 bg-gradient-to-b from-slate-900/70 via-j1kBg to-black -z-10"></div>
+
+<div class="min-h-screen max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col gap-8">
+
+    <!-- Header / breadcrumbs -->
+    <header class="flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+            <img src="JAVA1KIND_Logo.png" alt="JAVA1KIND Duke" class="w-10 h-10" loading="lazy" />
+            <div>
+                <div class="text-[0.65rem] uppercase tracking-[0.26em] text-slate-400">
+                    JAVA1KIND™
+                </div>
+                <div class="text-sm text-slate-200">
+                    Project Explorer
+                </div>
+            </div>
+        </div>
+        <nav class="flex items-center gap-5 text-[0.7rem] uppercase tracking-[0.2em] text-slate-400">
+            <a href="index.html" class="hover:text-j1kAccent transition">Home</a>
+            <a href="#frameworks" class="hover:text-j1kAccent transition">Frameworks</a>
+            <a href="#algorithms" class="hover:text-j1kAccent transition">Algorithms</a>
+            <a href="#systems" class="hover:text-j1kAccent transition">Systems</a>
+            <a href="#security" class="hover:text-j1kAccent transition">Security</a>
+        </nav>
+    </header>
+
+    <!-- Page title -->
+    <section class="space-y-3">
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black leading-tight">
+            Every Original <span class="text-j1kAccent">Framework</span>, Algorithm & System
+        </h1>
+        <p class="text-sm sm:text-base text-slate-300 max-w-3xl">
+            This catalog surfaces the major JAVA1KIND™ assets across operating systems, security tools,
+            AI engines, quantum modules, and research algorithms. Each tile links to a dedicated page
+            with deep technical and licensing detail.
+        </p>
+
+        <!-- Quick filter/search -->
+        <div class="flex flex-col sm:flex-row gap-3 sm:items-center mt-2">
+            <div class="relative flex-1">
+                <input id="projectSearch" type="text"
+                       class="w-full rounded-full bg-black/40 border border-slate-700 px-4 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-j1kAccent"
+                       placeholder="Search by name, domain, or tech stack…" />
+                <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-500">⌕</span>
+            </div>
+            <select id="typeFilter"
+                    class="rounded-full bg-black/40 border border-slate-700 px-4 py-2 text-xs text-slate-100 focus:outline-none focus:border-j1kAccent">
+                <option value="all">All types</option>
+                <option value="framework">Frameworks</option>
+                <option value="algorithm">Algorithms</option>
+                <option value="system">Systems / OS</option>
+                <option value="security">Security & Crypto</option>
+                <option value="ai">AI / ML / Quantum</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Project grids -->
+    <main class="flex-1 space-y-10 pb-10">
+
+        <!-- Frameworks -->
+        <section id="frameworks" class="space-y-4">
+            <div class="flex items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-semibold">Frameworks</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">
+                        Automation and governance frameworks designed for enterprises, OEMs, and government programs.
+                    </p>
+                </div>
+            </div>
+
+            <div id="frameworkGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- Algorithms -->
+        <section id="algorithms" class="space-y-4 border-t border-slate-800 pt-6">
+            <div class="flex items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-semibold">Algorithms & Research Engines</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">
+                        Original mathematical and cryptographic constructs such as PHC, ΩHCD, and quantum-safe models.
+                    </p>
+                </div>
+            </div>
+            <div id="algorithmGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- Systems -->
+        <section id="systems" class="space-y-4 border-t border-slate-800 pt-6">
+            <div class="flex items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-semibold">Systems & Operating Environments</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">
+                        DUKEªٱ, VirtualOS, Enterprise-OS™ variants, blockchain nodes, and OS simulators.
+                    </p>
+                </div>
+            </div>
+            <div id="systemGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- Security -->
+        <section id="security" class="space-y-4 border-t border-slate-800 pt-6">
+            <div class="flex items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-semibold">Security, Crypto & Tooling</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">
+                        Certificate authorities, secure loaders, IDS/IPS simulators, and cyber ranges.
+                    </p>
+                </div>
+            </div>
+            <div id="securityGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 pt-4 mt-2 pb-4 text-[0.7rem] text-slate-500 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+            © 2025 Devin B. Royal. All Rights Reserved. JAVA1KIND™ is the exclusive registry of Devin’s original software IP.
+        </div>
+        <div class="flex flex-wrap gap-3">
+            <span>Zero-Telemetry</span>
+            <span>Java-First</span>
+            <span>Offline-Capable</span>
+        </div>
+    </footer>
+</div>
+
+<script>
+/**
+ * Minimal in-browser catalog.
+ * Add entries here as you add project pages.
+ */
+const projects = [
+  {
+    id: 'enterprise-os',
+    name: 'Enterprise-OS™',
+    type: 'framework',
+    domain: 'Automation / Governance / OS',
+    stack: 'Java • Bash • Offline',
+    maturity: 'Flagship',
+    href: 'framework-enterprise-os.html'
+  },
+  {
+    id: 'duke-os',
+    name: 'DUKEªٱ – Neuro-Plastic OS',
+    type: 'system',
+    domain: 'Neuro-OS / AI Kernel',
+    stack: 'Java • Blockchain • WASM',
+    maturity: 'In-Progress',
+    href: '#'
+  },
+  {
+    id: 'phc',
+    name: 'Prime Harmonics Calculus (PHC)',
+    type: 'algorithm',
+    domain: 'Advanced Number Theory / Crypto',
+    stack: 'Math • Java • Python',
+    maturity: 'Research Core',
+    href: 'algorithm-phc.html'
+  },
+  {
+    id: 'omega-hcd',
+    name: 'ΩHCD – Omega Harmonic Coin Dynamics',
+    type: 'algorithm',
+    domain: 'Mathematical Economics / Crypto',
+    stack: 'Math • Simulation',
+    maturity: 'Research',
+    href: '#'
+  },
+  {
+    id: 'strong-ecc-ca',
+    name: 'Strong ECC CA Generator',
+    type: 'security',
+    domain: 'PKI / Certificate Authority',
+    stack: 'Java',
+    maturity: 'Product',
+    href: 'https://imnotarobot.gumroad.com/l/uqgnpj'
+  },
+  {
+    id: 'virtual-os',
+    name: 'VirtualOS Simulation',
+    type: 'system',
+    domain: 'OS Simulation / Education',
+    stack: 'Java',
+    maturity: 'Prototype',
+    href: '#'
+  }
+  // Add more items here over time.
+];
+
+function renderProjects() {
+  const search = document.getElementById('projectSearch').value.toLowerCase().trim();
+  const typeFilter = document.getElementById('typeFilter').value;
+
+  const buckets = {
+    framework: document.getElementById('frameworkGrid'),
+    algorithm: document.getElementById('algorithmGrid'),
+    system: document.getElementById('systemGrid'),
+    security: document.getElementById('securityGrid')
+  };
+  Object.values(buckets).forEach(el => { if (el) el.innerHTML = ''; });
+
+  projects.forEach(p => {
+    if (typeFilter !== 'all' && p.type !== typeFilter) return;
+    const text = (p.name + ' ' + p.domain + ' ' + p.stack + ' ' + p.maturity).toLowerCase();
+    if (search && !text.includes(search)) return;
+
+    const card = document.createElement('a');
+    card.href = p.href;
+    if (p.href === '#') card.href = 'javascript:void(0);';
+    card.className =
+      'group rounded-2xl border border-j1kBorder bg-black/50 p-4 flex flex-col gap-2 hover:border-j1kAccent hover:shadow-j1k transition';
+
+    const titleRow = document.createElement('div');
+    titleRow.className = 'flex items-center justify-between gap-3';
+
+    const title = document.createElement('div');
+    title.innerHTML =
+      '<div class="text-[0.65rem] uppercase tracking-[0.22em] text-slate-500">' +
+      p.domain +
+      '</div>' +
+      '<div class="mt-0.5 text-sm font-semibold text-slate-50">' +
+      p.name +
+      '</div>';
+    titleRow.appendChild(title);
+
+    const badge = document.createElement('span');
+    badge.className =
+      'text-[0.65rem] px-2 py-0.5 rounded-full border border-slate-700 text-slate-300';
+    badge.textContent = p.maturity;
+    titleRow.appendChild(badge);
+
+    card.appendChild(titleRow);
+
+    const meta = document.createElement('div');
+    meta.className = 'text-[0.7rem] text-slate-300 mt-1';
+    meta.textContent = p.stack;
+    card.appendChild(meta);
+
+    const typeTag = document.createElement('div');
+    typeTag.className = 'mt-2 text-[0.65rem] uppercase tracking-[0.22em] text-slate-500';
+    typeTag.textContent = p.type.toUpperCase();
+    card.appendChild(typeTag);
+
+    const cta = document.createElement('div');
+    cta.className =
+      'mt-1 text-[0.7rem] text-j1kAccent group-hover:translate-x-0.5 transition';
+    cta.textContent = p.href === '#' ? 'Details coming soon' : 'Open detail page ↗';
+    card.appendChild(cta);
+
+    if (buckets[p.type]) {
+      buckets[p.type].appendChild(card);
+    }
+  });
+}
+
+document.getElementById('projectSearch').addEventListener('input', renderProjects);
+document.getElementById('typeFilter').addEventListener('change', renderProjects);
+renderProjects();
+</script>
+
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+-->
+</body>
+</html>

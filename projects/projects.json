@@ -1,0 +1,893 @@
+{
+  "_copyright": "Copyright \u00a9 2025 Devin B. Royal. All Rights Reserved.",
+  "projects": [
+    {
+      "id": "Government & Defense",
+      "name": "Government & defense",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/Government & Defense.png",
+      "page": "Government & Defense.html"
+    },
+    {
+      "id": "PROJECT_ID",
+      "name": "Sample Project Template",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/PROJECT_ID.png",
+      "page": "PROJECT_ID.html"
+    },
+    {
+      "id": "adaptive-rbac-iam-system",
+      "name": "Adaptive RBAC IAM System",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/adaptive-rbac-iam-system.png",
+      "page": "adaptive-rbac-iam-system.html"
+    },
+    {
+      "id": "advanced-pentest-system",
+      "name": "Advanced Pentest System",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/advanced-pentest-system.png",
+      "page": "advanced-pentest-system.html"
+    },
+    {
+      "id": "aegis-azure-ad-hardening",
+      "name": "Aegis Azure Ad Hardening",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/aegis-azure-ad-hardening.png",
+      "page": "aegis-azure-ad-hardening.html"
+    },
+    {
+      "id": "aegis-intune-autopilot-suite",
+      "name": "Aegis Intune Autopilot Suite",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/aegis-intune-autopilot-suite.png",
+      "page": "aegis-intune-autopilot-suite.html"
+    },
+    {
+      "id": "ai-auto-refactor-engine",
+      "name": "AI Auto Refactor Engine",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/ai-auto-refactor-engine.png",
+      "page": "ai-auto-refactor-engine.html"
+    },
+    {
+      "id": "ai-compliance-governance",
+      "name": "AI Compliance Governance",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/ai-compliance-governance.png",
+      "page": "ai-compliance-governance.html"
+    },
+    {
+      "id": "algorithm-phc",
+      "name": "Algorithm PHC",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced mathematical models and algorithms.",
+      "image": "assets/img/algorithm-phc.png",
+      "page": "algorithm-phc.html"
+    },
+    {
+      "id": "boss-blockchain-os",
+      "name": "Boss Blockchain OS",
+      "category": "AI \u00b7 Operating System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/boss-blockchain-os.png",
+      "page": "boss-blockchain-os.html"
+    },
+    {
+      "id": "chimera-ai-governance",
+      "name": "Chimera AI Governance",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/chimera-ai-governance.png",
+      "page": "chimera-ai-governance.html"
+    },
+    {
+      "id": "chimera-licensing",
+      "name": "Chimera Licensing",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/chimera-licensing.png",
+      "page": "chimera-licensing.html"
+    },
+    {
+      "id": "chimera-polyglot-scanner",
+      "name": "Chimera Polyglot Scanner",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/chimera-polyglot-scanner.png",
+      "page": "chimera-polyglot-scanner.html"
+    },
+    {
+      "id": "chronoforge-framework",
+      "name": "Chronoforge Framework",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/chronoforge-framework.png",
+      "page": "chronoforge-framework.html"
+    },
+    {
+      "id": "clarity-alignment-orchestrator",
+      "name": "Clarity Alignment Orchestrator",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/clarity-alignment-orchestrator.png",
+      "page": "clarity-alignment-orchestrator.html"
+    },
+    {
+      "id": "clarity-safety-evaluator",
+      "name": "Clarity Safety Evaluator",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/clarity-safety-evaluator.png",
+      "page": "clarity-safety-evaluator.html"
+    },
+    {
+      "id": "cloudflare-deployment-kit",
+      "name": "Cloudflare Deployment Kit",
+      "category": "DevOps \u00b7 Framework",
+      "description": "A disciplined automation layer for building, packaging, and shipping software in regulated estates.",
+      "image": "assets/img/cloudflare-deployment-kit.png",
+      "page": "cloudflare-deployment-kit.html"
+    },
+    {
+      "id": "coe-engine",
+      "name": "Coe Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/coe-engine.png",
+      "page": "coe-engine.html"
+    },
+    {
+      "id": "cognitive-resilience-engine",
+      "name": "Cognitive Resilience Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/cognitive-resilience-engine.png",
+      "page": "cognitive-resilience-engine.html"
+    },
+    {
+      "id": "connect-graph-ai-optimizer",
+      "name": "Connect Graph AI Optimizer",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/connect-graph-ai-optimizer.png",
+      "page": "connect-graph-ai-optimizer.html"
+    },
+    {
+      "id": "connect-reality-labs-interface",
+      "name": "Connect Reality Labs Interface",
+      "category": "UX \u00b7 Interface",
+      "description": "An original ux component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/connect-reality-labs-interface.png",
+      "page": "connect-reality-labs-interface.html"
+    },
+    {
+      "id": "cryptohyperengine",
+      "name": "Cryptohyperengine",
+      "category": "Security \u00b7 Cryptography",
+      "description": "A cryptographic component built for clarity, repeatability, and offline analysis.",
+      "image": "assets/img/cryptohyperengine.png",
+      "page": "cryptohyperengine.html"
+    },
+    {
+      "id": "devsecops-intelligence-suite",
+      "name": "Devsecops Intelligence Suite",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/devsecops-intelligence-suite.png",
+      "page": "devsecops-intelligence-suite.html"
+    },
+    {
+      "id": "dtk-kernel",
+      "name": "Dtk Kernel",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/dtk-kernel.png",
+      "page": "dtk-kernel.html"
+    },
+    {
+      "id": "duke-core-scheduler",
+      "name": "Duke Core Scheduler",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/duke-core-scheduler.png",
+      "page": "duke-core-scheduler.html"
+    },
+    {
+      "id": "duke-memory-genome-layer",
+      "name": "Duke Memory Genome Layer",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/duke-memory-genome-layer.png",
+      "page": "duke-memory-genome-layer.html"
+    },
+    {
+      "id": "duke-neuro-os",
+      "name": "Duke Neuro OS",
+      "category": "AI \u00b7 Operating System",
+      "description": "An applied intelligent system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/duke-neuro-os.png",
+      "page": "duke-neuro-os.html"
+    },
+    {
+      "id": "duke-qpu-abstraction-layer",
+      "name": "Duke Qpu Abstraction Layer",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/duke-qpu-abstraction-layer.png",
+      "page": "duke-qpu-abstraction-layer.html"
+    },
+    {
+      "id": "duke-secure-enclave-architecture",
+      "name": "Duke Secure Enclave Architecture",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/duke-secure-enclave-architecture.png",
+      "page": "duke-secure-enclave-architecture.html"
+    },
+    {
+      "id": "duke-self-healing-protocol-engine",
+      "name": "Duke Self Healing Protocol Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/duke-self-healing-protocol-engine.png",
+      "page": "duke-self-healing-protocol-engine.html"
+    },
+    {
+      "id": "ecc-ca-generator",
+      "name": "ECC CA Generator",
+      "category": "Security \u00b7 Cryptography",
+      "description": "A cryptographic component built for clarity, repeatability, and offline analysis.",
+      "image": "assets/img/ecc-ca-generator.png",
+      "page": "ecc-ca-generator.html"
+    },
+    {
+      "id": "enterprise-ai-framework",
+      "name": "Enterprise AI Framework",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/enterprise-ai-framework.png",
+      "page": "enterprise-ai-framework.html"
+    },
+    {
+      "id": "enterprise-audit",
+      "name": "Enterprise Audit",
+      "category": "Governance \u00b7 Compliance",
+      "description": "An original governance component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-audit.png",
+      "page": "enterprise-audit.html"
+    },
+    {
+      "id": "enterprise-blockchain-node",
+      "name": "Enterprise Blockchain Node",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/enterprise-blockchain-node.png",
+      "page": "enterprise-blockchain-node.html"
+    },
+    {
+      "id": "enterprise-compliance-engine",
+      "name": "Enterprise Compliance Engine",
+      "category": "Governance \u00b7 Compliance",
+      "description": "An original governance component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-compliance-engine.png",
+      "page": "enterprise-compliance-engine.html"
+    },
+    {
+      "id": "enterprise-deploy",
+      "name": "Enterprise Deploy",
+      "category": "DevOps \u00b7 Framework",
+      "description": "A disciplined automation layer for building, packaging, and shipping software in regulated estates.",
+      "image": "assets/img/enterprise-deploy.png",
+      "page": "enterprise-deploy.html"
+    },
+    {
+      "id": "enterprise-meta-builder",
+      "name": "Enterprise Meta Builder",
+      "category": "DevOps \u00b7 Framework",
+      "description": "A disciplined automation layer for building, packaging, and shipping software in regulated estates.",
+      "image": "assets/img/enterprise-meta-builder.png",
+      "page": "enterprise-meta-builder.html"
+    },
+    {
+      "id": "enterprise-monitor",
+      "name": "Enterprise Monitor",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-monitor.png",
+      "page": "enterprise-monitor.html"
+    },
+    {
+      "id": "enterprise-observability-framework",
+      "name": "Enterprise Observability Framework",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-observability-framework.png",
+      "page": "enterprise-observability-framework.html"
+    },
+    {
+      "id": "enterprise-os-framework",
+      "name": "Enterprise OS Framework",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/enterprise-os-framework.png",
+      "page": "enterprise-os-framework.html"
+    },
+    {
+      "id": "enterprise-os-v3-monolith",
+      "name": "Enterprise OS V3 Monolith",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/enterprise-os-v3-monolith.png",
+      "page": "enterprise-os-v3-monolith.html"
+    },
+    {
+      "id": "enterprise-os",
+      "name": "Enterprise OS",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/enterprise-os.png",
+      "page": "enterprise-os.html"
+    },
+    {
+      "id": "enterprise-search",
+      "name": "Enterprise Search",
+      "category": "Enterprise \u00b7 Search",
+      "description": "An enterprise-grade search and indexing component for zero-telemetry environments.",
+      "image": "assets/img/enterprise-search.png",
+      "page": "enterprise-search.html"
+    },
+    {
+      "id": "enterprise-security",
+      "name": "Enterprise Security",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-security.png",
+      "page": "enterprise-security.html"
+    },
+    {
+      "id": "enterprise-wasm-contract-engine",
+      "name": "Enterprise Wasm Contract Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/enterprise-wasm-contract-engine.png",
+      "page": "enterprise-wasm-contract-engine.html"
+    },
+    {
+      "id": "eos-v4-cluster-manager",
+      "name": "Eos V4 Cluster Manager",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/eos-v4-cluster-manager.png",
+      "page": "eos-v4-cluster-manager.html"
+    },
+    {
+      "id": "eos-v4-compliance-node",
+      "name": "Eos V4 Compliance Node",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/eos-v4-compliance-node.png",
+      "page": "eos-v4-compliance-node.html"
+    },
+    {
+      "id": "eos-v4-kernel",
+      "name": "Eos V4 Kernel",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/eos-v4-kernel.png",
+      "page": "eos-v4-kernel.html"
+    },
+    {
+      "id": "eos-v4-offline-ai-runtime",
+      "name": "Eos V4 Offline AI Runtime",
+      "category": "AI \u00b7 Operating System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/eos-v4-offline-ai-runtime.png",
+      "page": "eos-v4-offline-ai-runtime.html"
+    },
+    {
+      "id": "federated-learning-engine",
+      "name": "Federated Learning Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/federated-learning-engine.png",
+      "page": "federated-learning-engine.html"
+    },
+    {
+      "id": "framework-enterprise-os",
+      "name": "Framework Enterprise OS",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/framework-enterprise-os.png",
+      "page": "framework-enterprise-os.html"
+    },
+    {
+      "id": "index",
+      "name": "Index",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/index.png",
+      "page": "index.html"
+    },
+    {
+      "id": "interlang-api",
+      "name": "Interlang API",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/interlang-api.png",
+      "page": "interlang-api.html"
+    },
+    {
+      "id": "java1kind-backend-system",
+      "name": "Java1kind Backend System",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/java1kind-backend-system.png",
+      "page": "java1kind-backend-system.html"
+    },
+    {
+      "id": "java1kind-frontend-system",
+      "name": "Java1kind Frontend System",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/java1kind-frontend-system.png",
+      "page": "java1kind-frontend-system.html"
+    },
+    {
+      "id": "jenkins-ci-pipeline-framework",
+      "name": "Jenkins CI Pipeline Framework",
+      "category": "DevOps \u00b7 Framework",
+      "description": "A disciplined automation layer for building, packaging, and shipping software in regulated estates.",
+      "image": "assets/img/jenkins-ci-pipeline-framework.png",
+      "page": "jenkins-ci-pipeline-framework.html"
+    },
+    {
+      "id": "macos-package-signer",
+      "name": "Macos Package Signer",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/macos-package-signer.png",
+      "page": "macos-package-signer.html"
+    },
+    {
+      "id": "mnist-ai-service",
+      "name": "Mnist AI Service",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/mnist-ai-service.png",
+      "page": "mnist-ai-service.html"
+    },
+    {
+      "id": "myndforge-app-engine",
+      "name": "Myndforge App Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/myndforge-app-engine.png",
+      "page": "myndforge-app-engine.html"
+    },
+    {
+      "id": "myndforge-cognitive-ui",
+      "name": "Myndforge Cognitive Ui",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/myndforge-cognitive-ui.png",
+      "page": "myndforge-cognitive-ui.html"
+    },
+    {
+      "id": "myndforge-core",
+      "name": "Myndforge Core",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/myndforge-core.png",
+      "page": "myndforge-core.html"
+    },
+    {
+      "id": "myndforge-knowledge-mesh",
+      "name": "Myndforge Knowledge Mesh",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/myndforge-knowledge-mesh.png",
+      "page": "myndforge-knowledge-mesh.html"
+    },
+    {
+      "id": "neural-attention-synthesizer",
+      "name": "Neural Attention Synthesizer",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/neural-attention-synthesizer.png",
+      "page": "neural-attention-synthesizer.html"
+    },
+    {
+      "id": "neural-lattice-storage-engine",
+      "name": "Neural Lattice Storage Engine",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "An original research component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/neural-lattice-storage-engine.png",
+      "page": "neural-lattice-storage-engine.html"
+    },
+    {
+      "id": "neural-virtual-machine",
+      "name": "Neural Virtual Machine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/neural-virtual-machine.png",
+      "page": "neural-virtual-machine.html"
+    },
+    {
+      "id": "neuro-plastic-model-loader",
+      "name": "Neuro Plastic Model Loader",
+      "category": "AI \u00b7 System",
+      "description": "An applied intelligent system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/neuro-plastic-model-loader.png",
+      "page": "neuro-plastic-model-loader.html"
+    },
+    {
+      "id": "neuromesh-adaptive-reasoner",
+      "name": "Neuromesh Adaptive Reasoner",
+      "category": "AI \u00b7 System",
+      "description": "An applied intelligent system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/neuromesh-adaptive-reasoner.png",
+      "page": "neuromesh-adaptive-reasoner.html"
+    },
+    {
+      "id": "nil-sdk",
+      "name": "Nil SDK",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/nil-sdk.png",
+      "page": "nil-sdk.html"
+    },
+    {
+      "id": "oracle-ses-integration-suite",
+      "name": "Oracle Ses Integration Suite",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/oracle-ses-integration-suite.png",
+      "page": "oracle-ses-integration-suite.html"
+    },
+    {
+      "id": "orchard-ml-metal-engine",
+      "name": "Orchard Ml Metal Engine",
+      "category": "AI \u00b7 System",
+      "description": "An applied intelligent system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/orchard-ml-metal-engine.png",
+      "page": "orchard-ml-metal-engine.html"
+    },
+    {
+      "id": "orchard-secure-enclave-toolkit",
+      "name": "Orchard Secure Enclave Toolkit",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/orchard-secure-enclave-toolkit.png",
+      "page": "orchard-secure-enclave-toolkit.html"
+    },
+    {
+      "id": "phc-tensor-engine",
+      "name": "PHC Tensor Engine",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced mathematical models and algorithms.",
+      "image": "assets/img/phc-tensor-engine.png",
+      "page": "phc-tensor-engine.html"
+    },
+    {
+      "id": "phi-lattice-encryption",
+      "name": "Phi Lattice Encryption",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A cryptographic component built for clarity, repeatability, and offline analysis.",
+      "image": "assets/img/phi-lattice-encryption.png",
+      "page": "phi-lattice-encryption.html"
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "name": "Post Quantum Cryptography",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/post-quantum-cryptography.png",
+      "page": "post-quantum-cryptography.html"
+    },
+    {
+      "id": "prime-harmonics-calculus",
+      "name": "Prime Harmonics Calculus",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/prime-harmonics-calculus.png",
+      "page": "prime-harmonics-calculus.html"
+    },
+    {
+      "id": "project-aegis-microsoft",
+      "name": "Project Aegis (Microsoft)",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/project-aegis-microsoft.png",
+      "page": "project-aegis-microsoft.html"
+    },
+    {
+      "id": "project-chimera-google",
+      "name": "Project Chimera (Google)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-chimera-google.png",
+      "page": "project-chimera-google.html"
+    },
+    {
+      "id": "project-clarity-openai",
+      "name": "Project Clarity (Openai)",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/project-clarity-openai.png",
+      "page": "project-clarity-openai.html"
+    },
+    {
+      "id": "project-connect-meta",
+      "name": "Project Connect (Meta)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-connect-meta.png",
+      "page": "project-connect-meta.html"
+    },
+    {
+      "id": "project-orchard-apple",
+      "name": "Project Orchard (Apple)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-orchard-apple.png",
+      "page": "project-orchard-apple.html"
+    },
+    {
+      "id": "project-sentry-amazon",
+      "name": "Project Sentry (Amazon)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-sentry-amazon.png",
+      "page": "project-sentry-amazon.html"
+    },
+    {
+      "id": "project-synergy-ibm",
+      "name": "Project Synergy (Ibm)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-synergy-ibm.png",
+      "page": "project-synergy-ibm.html"
+    },
+    {
+      "id": "project-veritas-oracle",
+      "name": "Project Veritas (Oracle)",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/project-veritas-oracle.png",
+      "page": "project-veritas-oracle.html"
+    },
+    {
+      "id": "quantum-ai-comparison-engine",
+      "name": "Quantum AI Comparison Engine",
+      "category": "AI \u00b7 System",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/quantum-ai-comparison-engine.png",
+      "page": "quantum-ai-comparison-engine.html"
+    },
+    {
+      "id": "quantum-fourier-transform",
+      "name": "Quantum Fourier Transform",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/quantum-fourier-transform.png",
+      "page": "quantum-fourier-transform.html"
+    },
+    {
+      "id": "quantum-gradient-engine",
+      "name": "Quantum Gradient Engine",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/quantum-gradient-engine.png",
+      "page": "quantum-gradient-engine.html"
+    },
+    {
+      "id": "quantum-resistant-hash-generator",
+      "name": "Quantum Resistant Hash Generator",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/quantum-resistant-hash-generator.png",
+      "page": "quantum-resistant-hash-generator.html"
+    },
+    {
+      "id": "quantum-safe-vpn-system",
+      "name": "Quantum Safe Vpn System",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/quantum-safe-vpn-system.png",
+      "page": "quantum-safe-vpn-system.html"
+    },
+    {
+      "id": "runtime-java-code-generator",
+      "name": "Runtime Java Code Generator",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/runtime-java-code-generator.png",
+      "page": "runtime-java-code-generator.html"
+    },
+    {
+      "id": "sbom-spdx-generator-script",
+      "name": "SBOM Spdx Generator Script",
+      "category": "Governance \u00b7 Compliance",
+      "description": "An original governance component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/sbom-spdx-generator-script.png",
+      "page": "sbom-spdx-generator-script.html"
+    },
+    {
+      "id": "secure-boot-system",
+      "name": "Secure Boot System",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/secure-boot-system.png",
+      "page": "secure-boot-system.html"
+    },
+    {
+      "id": "secure-container-runtime-hypervisor",
+      "name": "Secure Container Runtime Hypervisor",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/secure-container-runtime-hypervisor.png",
+      "page": "secure-container-runtime-hypervisor.html"
+    },
+    {
+      "id": "secure-payment-processor",
+      "name": "Secure Payment Processor",
+      "category": "Security \u00b7 Financial Systems",
+      "description": "A reference-grade payment architecture emphasizing integrity, separation of duties, and auditability.",
+      "image": "assets/img/secure-payment-processor.png",
+      "page": "secure-payment-processor.html"
+    },
+    {
+      "id": "secure-wifi-extender-script",
+      "name": "Secure Wifi Extender Script",
+      "category": "Security \u00b7 Network / Defense",
+      "description": "A security-focused component built to monitor, defend, and harden critical paths.",
+      "image": "assets/img/secure-wifi-extender-script.png",
+      "page": "secure-wifi-extender-script.html"
+    },
+    {
+      "id": "self-healing-ai-module",
+      "name": "Self Healing AI Module",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/self-healing-ai-module.png",
+      "page": "self-healing-ai-module.html"
+    },
+    {
+      "id": "sentry-eventbridge-monitor",
+      "name": "Sentry Eventbridge Monitor",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/sentry-eventbridge-monitor.png",
+      "page": "sentry-eventbridge-monitor.html"
+    },
+    {
+      "id": "sentry-lambda-security-suite",
+      "name": "Sentry Lambda Security Suite",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/sentry-lambda-security-suite.png",
+      "page": "sentry-lambda-security-suite.html"
+    },
+    {
+      "id": "spectral-lattice-simulator",
+      "name": "Spectral Lattice Simulator",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced mathematical models and algorithms.",
+      "image": "assets/img/spectral-lattice-simulator.png",
+      "page": "spectral-lattice-simulator.html"
+    },
+    {
+      "id": "spectral-prime-engine",
+      "name": "Spectral Prime Engine",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced mathematical models and algorithms.",
+      "image": "assets/img/spectral-prime-engine.png",
+      "page": "spectral-prime-engine.html"
+    },
+    {
+      "id": "sqlite-java-dao-engine",
+      "name": "Sqlite Java Dao Engine",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/sqlite-java-dao-engine.png",
+      "page": "sqlite-java-dao-engine.html"
+    },
+    {
+      "id": "synergy-mainframe-modernizer",
+      "name": "Synergy Mainframe Modernizer",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/synergy-mainframe-modernizer.png",
+      "page": "synergy-mainframe-modernizer.html"
+    },
+    {
+      "id": "synergy-quantum-bridge",
+      "name": "Synergy Quantum Bridge",
+      "category": "Research \u00b7 Quantum / Math",
+      "description": "A focused environment for experimenting with advanced quantum models and algorithms.",
+      "image": "assets/img/synergy-quantum-bridge.png",
+      "page": "synergy-quantum-bridge.html"
+    },
+    {
+      "id": "synthsec-engine",
+      "name": "Synthsec Engine",
+      "category": "Security \u00b7 Network / Defense",
+      "description": "A security-focused component built to monitor, defend, and harden critical paths.",
+      "image": "assets/img/synthsec-engine.png",
+      "page": "synthsec-engine.html"
+    },
+    {
+      "id": "threatshield-ids-ips",
+      "name": "Threatshield IDS IPS",
+      "category": "Security \u00b7 Network / Defense",
+      "description": "A security-focused component built to monitor, defend, and harden critical paths.",
+      "image": "assets/img/threatshield-ids-ips.png",
+      "page": "threatshield-ids-ips.html"
+    },
+    {
+      "id": "universal-meta-builder",
+      "name": "Universal Meta Builder",
+      "category": "DevOps \u00b7 Framework",
+      "description": "A disciplined automation layer for building, packaging, and shipping software in regulated estates.",
+      "image": "assets/img/universal-meta-builder.png",
+      "page": "universal-meta-builder.html"
+    },
+    {
+      "id": "veritas-autonomous-db-optimizer",
+      "name": "Veritas Autonomous DB Optimizer",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/veritas-autonomous-db-optimizer.png",
+      "page": "veritas-autonomous-db-optimizer.html"
+    },
+    {
+      "id": "veritas-oem-control-plane",
+      "name": "Veritas OEM Control Plane",
+      "category": "Framework \u00b7 System",
+      "description": "An original framework component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/veritas-oem-control-plane.png",
+      "page": "veritas-oem-control-plane.html"
+    },
+    {
+      "id": "virtualos",
+      "name": "Virtualos",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/virtualos.png",
+      "page": "virtualos.html"
+    },
+    {
+      "id": "xr-interface-os-module",
+      "name": "XR Interface OS Module",
+      "category": "Operating System \u00b7 Framework",
+      "description": "An operating system\u2013oriented project that treats control, introspection, and safety as first-class concerns.",
+      "image": "assets/img/xr-interface-os-module.png",
+      "page": "xr-interface-os-module.html"
+    },
+    {
+      "id": "zero-telemetry-ai-system",
+      "name": "Zero Telemetry AI System",
+      "category": "AI \u00b7 System",
+      "description": "An applied AI system designed to keep automation observable, testable, and under control.",
+      "image": "assets/img/zero-telemetry-ai-system.png",
+      "page": "zero-telemetry-ai-system.html"
+    },
+    {
+      "id": "zero-trust-identity-core",
+      "name": "Zero Trust Identity Core",
+      "category": "Security \u00b7 Network / Defense",
+      "description": "An original security component within the JAVA1KIND\u2122 and Enterprise-OS\u2122 ecosystem.",
+      "image": "assets/img/zero-trust-identity-core.png",
+      "page": "zero-trust-identity-core.html"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JAVA1KIND™ – All Projects</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        j1kBg: "#020617",
+        j1kPanel: "#030a1a",
+        j1kAccent: "#f97316",
+        j1kBorder: "#1f2937",
+      }
+    }
+  }
+}
+</script>
+
+<style>
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 0px 25px rgba(0,255,255,0.25);
+}
+</style>
+
+</head>
+<body class="bg-j1kBg text-slate-100 font-sans antialiased">
+
+<div class="min-h-screen max-w-7xl mx-auto px-6 py-12">
+
+<header class="flex items-center justify-between mb-10">
+  <div class="flex items-center gap-3">
+    <img src="../JAVA1KIND_Logo.png" class="w-10 h-10">
+    <div>
+      <div class="text-[0.65rem] uppercase tracking-[0.26em] text-slate-400">JAVA1KIND™</div>
+      <div class="text-sm text-slate-200">Enterprise Project Index</div>
+    </div>
+  </div>
+
+  <nav class="flex gap-6 text-xs uppercase tracking-[0.22em] text-slate-400">
+    <a href="../index.html" class="hover:text-j1kAccent">Home</a>
+  </nav>
+</header>
+
+<h1 class="text-3xl font-black tracking-tight mb-6">All JAVA1KIND™ Projects</h1>
+
+<section id="project-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></section>
+
+</div>
+
+<script>
+// Load all 111 projects dynamically
+fetch("projects.json")
+  .then(r => r.json())
+  .then(data => {
+      const grid = document.getElementById("project-grid");
+
+      data.projects.forEach(p => {
+          const el = document.createElement("a");
+          el.href = p.page;
+          el.className =
+            "rounded-2xl border border-j1kBorder bg-j1kPanel p-4 flex flex-col gap-4 card-hover transition";
+
+          el.innerHTML = `
+            <img src="${p.image}" class="rounded-xl object-cover h-40 w-full" alt="${p.name}">
+            <div>
+              <h2 class="text-lg font-semibold">${p.name}</h2>
+              <p class="text-xs text-slate-400">${p.description}</p>
+            </div>
+          `;
+
+          grid.appendChild(el);
+      });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+ *
+ * File: projects/enterprise-os-v3-monolith.html
+ * Purpose: Project page for Enterprise OS V3 Monolith.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Enterprise OS V3 Monolith | JAVA1KIND™</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Enterprise OS V3 Monolith — part of the JAVA1KIND™ ecosystem engineered by Devin B. Royal." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            j1kBg: '#020617',
+            j1kPanel: '#020617',
+            j1kBorder: '#1f2937',
+            j1kAccent: '#84cc16'
+          },
+          fontFamily: {
+            sans: [
+              'system-ui',
+              '-apple-system',
+              'BlinkMacSystemFont',
+              'SF Pro Text',
+              'Segoe UI',
+              'Roboto',
+              'sans-serif'
+            ]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-attachment: fixed;
+    }
+    .hero-bg {
+      background: radial-gradient(circle at top, #84cc1633, transparent 55%), linear-gradient(to bottom, #020617, #020617 40%, #000000 100%);
+    }
+    .glass-panel {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.96));
+      border: 1px solid rgba(148,163,184,0.5);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.9);
+    }
+    .accent-border {
+      border-color: #84cc16;
+    }
+    .accent-text {
+      color: #84cc16;
+    }
+    .accent-pill {
+      background: linear-gradient(90deg, #84cc16, #84cc16aa);
+    }
+  </style>
+</head>
+<body class="bg-j1kBg text-slate-100 font-sans antialiased">
+  <!-- Global background -->
+  <div class="fixed inset-0 -z-30 hero-bg"></div>
+
+  <div class="min-h-screen max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col gap-8">
+    <!-- Header -->
+    <header class="flex items-center justify-between">
+      <a href="../index.html" class="flex items-center gap-3 group">
+        <img src="../JAVA1KIND_Logo.png" alt="JAVA1KIND Logo"
+             class="w-10 h-10 rounded-lg shadow-lg group-hover:scale-105 transition-transform" />
+        <div>
+          <div class="text-[0.6rem] uppercase tracking-[0.26em] text-slate-400">
+            JAVA1KIND™
+          </div>
+          <div class="text-xs text-slate-300">
+            Proprietary Enterprise Technologies
+          </div>
+        </div>
+      </a>
+      <nav class="flex items-center gap-5 text-[0.7rem] uppercase tracking-[0.22em] text-slate-400">
+        <a href="../index.html" class="hover:text-j1kAccent transition-colors">Home</a>
+        <a href="../projects/index.html" class="hover:text-j1kAccent transition-colors">Projects</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden rounded-3xl border accent-border shadow-2xl">
+      <div class="absolute inset-0 bg-gradient-to-br from-black/80 via-slate-950/85 to-slate-900/80"></div>
+      <div class="relative glass-panel m-4 sm:m-6 md:m-8 rounded-3xl p-5 sm:p-7 md:p-9">
+        <div class="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between">
+          <div class="space-y-3 max-w-xl">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-[0.65rem] uppercase tracking-[0.22em] text-slate-900 accent-pill">
+              Operating System · Framework
+            </span>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight">
+              Enterprise OS V3 Monolith
+            </h1>
+            <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+              An operating system–oriented project that treats control, introspection, and safety as first-class concerns.
+            </p>
+          </div>
+          <div class="text-xs sm:text-[0.75rem] text-right space-y-1 text-slate-400">
+            <div>Engineered by <span class="text-slate-100">Devin B. Royal</span></div>
+            <div class="text-[0.65rem]">
+              Zero-Telemetry · Closed-Source · Enterprise-Grade
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="relative z-10 pb-3 flex justify-center text-[0.6rem] text-slate-400">
+        © 2025 Devin B. Royal. All Rights Reserved.
+      </div>
+    </section>
+
+    <!-- Main content -->
+    <main class="grid lg:grid-cols-[minmax(0,2fr)_minmax(260px,1fr)] gap-8">
+      <div class="space-y-8">
+        <!-- Overview -->
+        <section class="space-y-3">
+          <h2 class="text-lg font-semibold tracking-tight accent-text">Overview</h2>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            Enterprise OS V3 Monolith is an original operating system · framework engineered by Devin B. Royal as part of the closed-source JAVA1KIND™ ecosystem. It is designed for environments where telemetry must be tightly controlled, changes must be explainable, and systems need to remain operable even when disconnected from the public internet.
+          </p>
+        </section>
+
+        <!-- Architecture -->
+        <section class="space-y-3">
+          <h2 class="text-lg font-semibold tracking-tight accent-text">Architecture & Design</h2>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            The architecture is deliberately modular so that teams can adopt the pieces they need without being forced
+            into a rigid monolith. At a high level, the system is organized into the following areas:
+          </p>
+          <ul class="text-sm text-slate-200 space-y-1 list-disc list-inside">
+            <li>A core engine that encapsulates Enterprise OS V3 Monolith's primary logic, policies, and execution flow.</li>
+            <li>Integration layers that connect to adjacent systems while enforcing clear boundaries and contracts.</li>
+            <li>An observability and reporting surface that makes internal behavior inspectable without exposing secrets.</li>
+          </ul>
+        </section>
+
+        <!-- Capabilities -->
+        <section class="space-y-3">
+          <h2 class="text-lg font-semibold tracking-tight accent-text">Key Capabilities</h2>
+          <ul class="text-sm text-slate-200 space-y-1 list-disc list-inside">
+            <li>Designed to run in zero-telemetry, offline, or air-gapped environments.</li>
+            <li>Favors explicit configuration and documented behavior over hidden magic.</li>
+            <li>Supports reproducible testing so changes can be validated before production rollout.</li>
+            <li>Documented extension points so the system can evolve without destabilizing the core.</li>
+          </ul>
+        </section>
+
+        <!-- Use cases -->
+        <section class="space-y-3">
+          <h2 class="text-lg font-semibold tracking-tight accent-text">Ideal Use Cases</h2>
+          <ul class="text-sm text-slate-200 space-y-1 list-disc list-inside">
+            <li>Internal labs that need to evaluate Enterprise OS V3 Monolith without exposing data or infrastructure to third parties.</li>
+            <li>Enterprise or government programs exploring secure, automation-friendly building blocks.</li>
+            <li>As a reference implementation when designing adjacent systems or migration strategies.</li>
+          </ul>
+        </section>
+
+        <!-- Licensing -->
+        <section class="space-y-3">
+          <h2 class="text-lg font-semibold tracking-tight accent-text">Licensing & IP</h2>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            Enterprise OS V3 Monolith is proprietary software authored by <span class="font-semibold">Devin B. Royal</span> and forms part
+            of the JAVA1KIND™ ecosystem. It is available for evaluation, OEM integration, and enterprise licensing under
+            custom commercial terms. Architecture briefings, private source review, and long-term support can be arranged
+            under separate agreement.
+          </p>
+        </section>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="space-y-4">
+        <section class="rounded-2xl border border-j1kBorder bg-black/60 backdrop-blur p-4 space-y-3">
+          <h3 class="text-xs font-semibold tracking-[0.18em] uppercase text-slate-400">
+            Project Profile
+          </h3>
+          <dl class="text-[0.8rem] text-slate-200 space-y-1">
+            <div class="flex justify-between gap-2">
+              <dt class="text-slate-400">Category</dt>
+              <dd class="font-medium text-slate-100">Operating System · Framework</dd>
+            </div>
+            <div class="flex justify-between gap-2">
+              <dt class="text-slate-400">Stack</dt>
+              <dd class="text-right">Java-centric core · Supporting Bash/Python tooling</dd>
+            </div>
+            <div class="flex justify-between gap-2">
+              <dt class="text-slate-400">Posture</dt>
+              <dd class="text-right">Zero-Telemetry · Offline-Capable</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="rounded-2xl border border-j1kBorder bg-black/60 backdrop-blur p-4 space-y-3">
+          <h3 class="text-xs font-semibold tracking-[0.18em] uppercase text-slate-400">
+            Integration Notes
+          </h3>
+          <p class="text-[0.8rem] text-slate-200 leading-relaxed">
+            This project is designed to coexist with other components in the JAVA1KIND™ and Enterprise-OS™ families. It
+            favors clear contracts, strong boundaries, and deployment patterns that still work in disconnected or highly
+            regulated environments.
+          </p>
+        </section>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-6 pt-4 border-t border-slate-800 text-[0.7rem] text-slate-500 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <div>© 2025 Devin B. Royal. All Rights Reserved. JAVA1KIND™</div>
+      <div class="flex gap-4 flex-wrap">
+        <span>Zero-Telemetry</span>
+        <span>Enterprise-Grade</span>
+        <span>Closed-Source</span>
+      </div>
+    </footer>
+  </div>
+
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+-->
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+ *
+ * File: framework-enterprise-os.html
+ * Purpose: Top-tier framework page for Enterprise-OS™.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Enterprise-OS™ Framework — JAVA1KIND™</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Enterprise-OS™ is a zero-telemetry, offline automation and governance framework authored by Devin B. Royal and distributed under custom commercial, OEM, and government licensing." />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        j1kBg: '#020617',
+                        j1kPanel: '#020819',
+                        j1kAccent: '#f97316',
+                        j1kAccentSoft: '#fb923c',
+                        j1kBorder: '#1f2937'
+                    },
+                    fontFamily: {
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'Segoe UI', 'Roboto', 'sans-serif']
+                    },
+                    boxShadow: {
+                        j1k: '0 18px 45px rgba(0,0,0,0.85)'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-j1kBg text-slate-100 font-sans antialiased">
+
+<div class="pointer-events-none fixed inset-0 bg-gradient-to-b from-slate-900/70 via-j1kBg to-black -z-10"></div>
+
+<div class="min-h-screen max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col gap-8">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+            <img src="JAVA1KIND_Logo.png" alt="JAVA1KIND Duke" class="w-9 h-9" loading="lazy" />
+            <div>
+                <div class="text-[0.65rem] uppercase tracking-[0.26em] text-slate-400">
+                    JAVA1KIND™ Framework
+                </div>
+                <div class="text-sm text-slate-200">
+                    Enterprise-OS™ — Zero-Telemetry Automation Framework
+                </div>
+            </div>
+        </div>
+        <nav class="flex items-center gap-4 text-[0.7rem] uppercase tracking-[0.2em] text-slate-400">
+            <a href="index.html" class="hover:text-j1kAccent transition">Home</a>
+            <a href="projects.html" class="hover:text-j1kAccent transition">Projects</a>
+            <a href="enterprise-os.html" class="hover:text-j1kAccent transition">Exec Overview</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <main class="flex-1 flex flex-col gap-10 pb-10">
+        <section class="grid lg:grid-cols-[1.6fr,1.1fr] gap-10 items-start">
+            <div class="space-y-5">
+                <div class="inline-flex items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/5 px-4 py-1.5 text-[0.65rem] uppercase tracking-[0.26em] text-amber-100">
+                    <span class="inline-block h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.9)]"></span>
+                    Flagship Framework • Zero-Telemetry • Offline-First
+                </div>
+
+                <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black leading-tight">
+                    Enterprise-OS™<br>
+                    <span class="text-j1kAccent">Automation, Governance & Compliance</span><br>
+                    without Cloud Dependence.
+                </h1>
+
+                <p class="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
+                    Enterprise-OS™ is a closed-source, offline automation and governance framework authored
+                    by <span class="font-semibold text-slate-100">Devin&nbsp;B.&nbsp;Royal</span>. It is engineered for
+                    enterprises, OEMs, and government programs that cannot accept SaaS-only tooling,
+                    opaque telemetry, or uncontrolled open-source chains.
+                </p>
+
+                <div class="grid sm:grid-cols-3 gap-4 text-xs">
+                    <div class="rounded-2xl border border-j1kBorder bg-black/50 px-4 py-3">
+                        <div class="text-[0.65rem] uppercase tracking-[0.24em] text-slate-500">Primary Use</div>
+                        <div class="mt-1 text-slate-100 font-semibold">
+                            Automation OS & Governance Layer
+                        </div>
+                    </div>
+                    <div class="rounded-2xl border border-j1kBorder bg-black/50 px-4 py-3">
+                        <div class="text-[0.65rem] uppercase tracking-[0.24em] text-slate-500">Deployment</div>
+                        <div class="mt-1 text-slate-100 font-semibold">
+                            Offline • Air-Gap • SCIF-Capable
+                        </div>
+                    </div>
+                    <div class="rounded-2xl border border-j1kBorder bg-black/50 px-4 py-3">
+                        <div class="text-[0.65rem] uppercase tracking-[0.24em] text-slate-500">Stack</div>
+                        <div class="mt-1 text-slate-100 font-semibold">
+                            Java • Bash • Local Agents
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 sm:items-center">
+                    <a href="enterprise-os.html"
+                       class="inline-flex items-center justify-center rounded-full bg-j1kAccent px-7 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.22em] text-black hover:bg-j1kAccentSoft transition">
+                        Read Executive Briefing
+                    </a>
+                    <a href="mailto:devin-royal@java1kind.org?subject=Enterprise-OS%E2%84%A2%20Licensing%20Inquiry"
+                       class="inline-flex items-center justify-center rounded-full border border-slate-600 bg-black/20 px-7 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.22em] text-slate-200 hover:border-j1kAccent hover:text-j1kAccent transition">
+                        Request Licensing Pack
+                    </a>
+                </div>
+            </div>
+
+            <!-- Visual -->
+            <aside class="relative">
+                <div class="rounded-3xl border border-slate-700/80 bg-black/70 shadow-j1k overflow-hidden">
+                    <div class="border-b border-slate-800 px-4 py-2 flex items-center justify-between text-[0.7rem] text-slate-400">
+                        <span>Enterprise-OS™ Control Surface</span>
+                        <span class="text-emerald-400">Pipelines Stable</span>
+                    </div>
+                    <img src="Enterprise-OS.png" alt="Enterprise-OS dashboard" class="w-full h-60 sm:h-72 object-cover" loading="lazy" />
+                    <div class="px-4 py-3 text-[0.7rem] text-slate-400">
+                        Conceptual view of the Enterprise-OS™ orchestration plane unifying build, deployment, compliance,
+                        and security telemetry into a single offline surface.
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Architecture & Capabilities -->
+        <section class="grid lg:grid-cols-[1.5fr,1.2fr] gap-10">
+            <div class="space-y-4">
+                <h2 class="text-lg sm:text-xl font-semibold">Architecture Overview</h2>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    Enterprise-OS™ is structured as a layered automation OS:
+                </p>
+                <ul class="text-sm text-slate-300 space-y-2">
+                    <li>• <span class="font-semibold">Core Kernel:</span> Java-based orchestration engine with pluggable modules for CI/CD, config, and policy.</li>
+                    <li>• <span class="font-semibold">Execution Layer:</span> Bash/CLI meta-builders, task runners, and integration shims for existing tools.</li>
+                    <li>• <span class="font-semibold">Governance Plane:</span> Policy enforcement, license tracking, SBOM hooks, and audit event streams.</li>
+                    <li>• <span class="font-semibold">Interface Layer:</span> Terminal UI, dashboards, and reporting surfaces that work offline.</li>
+                </ul>
+
+                <div class="mt-4 rounded-2xl border border-j1kBorder bg-black/60 px-4 py-4 text-xs text-slate-300 space-y-2">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        SECURITY & TELEMETRY POSITION
+                    </div>
+                    <p>• No forced cloud callbacks or opaque analytics libraries.</p>
+                    <p>• All logs, artifacts, and policies live in your environment under your control.</p>
+                    <p>• Designed to align with NIST, CIS, and regulated-sector expectations.</p>
+                </div>
+            </div>
+
+            <!-- Capabilities matrix -->
+            <div class="space-y-4">
+                <h2 class="text-lg sm:text-xl font-semibold">Capabilities Matrix</h2>
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 p-4 text-sm text-slate-300 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span>CI/CD Orchestration (Multi-Tool)</span>
+                        <span class="text-emerald-400 text-xs">Ready</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span>Offline Governance & Policy Engine</span>
+                        <span class="text-emerald-400 text-xs">Ready</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span>Meta-Builder Integration (Bash, Make, etc.)</span>
+                        <span class="text-emerald-400 text-xs">Ready</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span>SBOM / License Tracking Hooks</span>
+                        <span class="text-yellow-300 text-xs">Configurable</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span>AI-Assisted Compliance Recommendations</span>
+                        <span class="text-slate-400 text-xs">Planned</span>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 p-4 text-xs text-slate-300 space-y-2">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        TYPICAL DEPLOYMENT
+                    </div>
+                    <p>• Single offline control node with local agents per build/compute host.</p>
+                    <p>• Integration with your existing Git, build, and artifact tooling.</p>
+                    <p>• Hardened according to your internal baselines and security requirements.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Licensing -->
+        <section class="space-y-4 border-t border-slate-800 pt-6">
+            <h2 class="text-lg sm:text-xl font-semibold">Licensing & Engagement</h2>
+            <div class="grid md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 p-4 space-y-2">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        COMMERCIAL ENTERPRISE
+                    </div>
+                    <p>• On-prem / data-center deployments.</p>
+                    <p>• Named environment or CPU-core licensing.</p>
+                    <p>• Optional support & update streams.</p>
+                </div>
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 p-4 space-y-2">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        GOVERNMENT & DEFENSE
+                    </div>
+                    <p>• Government addendum and risk packet.</p>
+                    <p>• Air-gap and SCIF deployment profiles.</p>
+                    <p>• Integrator and contractor pathways.</p>
+                </div>
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 p-4 space-y-2">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        OEM & STRATEGIC
+                    </div>
+                    <p>• Embed Enterprise-OS™ within your product.</p>
+                    <p>• White-label and co-branded options.</p>
+                    <p>• Partial or full IP acquisition discussions.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 mt-2 text-xs sm:text-sm">
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 px-4 py-4 flex-1">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        CONTACT
+                    </div>
+                    <p class="mt-2 text-slate-200 font-semibold">
+                        Devin B. Royal
+                    </p>
+                    <p class="mt-1 text-slate-300">
+                        Email:
+                        <a href="mailto:devin-royal@java1kind.org" class="underline hover:text-j1kAccent">
+                            devin-royal@java1kind.org
+                        </a>
+                        <br/>
+                        Phone: (940) 783-1609
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-j1kBorder bg-black/60 px-4 py-4 flex-1">
+                    <div class="text-[0.68rem] uppercase tracking-[0.24em] text-slate-500">
+                        NEXT STEP
+                    </div>
+                    <p class="mt-2 text-slate-300">
+                        Send a short description of your environment, regulatory posture, and what Enterprise-OS™
+                        should govern. A focused technical and commercial session can follow.
+                    </p>
+                    <a href="mailto:devin-royal@java1kind.org?subject=Enterprise-OS%E2%84%A2%20Licensing%20Request"
+                       class="mt-3 inline-flex items-center justify-center rounded-full bg-j1kAccent px-6 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-black hover:bg-j1kAccentSoft transition">
+                        Request Call & Materials
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-800 pt-4 mt-2 pb-4 text-[0.7rem] text-slate-500 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>© 2025 Devin B. Royal. All Rights Reserved. Enterprise-OS™ is proprietary software licensed directly by the author.</div>
+        <div class="flex flex-wrap gap-3">
+            <span>Zero-Telemetry</span><span>Java-First</span><span>Offline-Capable</span>
+        </div>
+    </footer>
+</div>
+
+<!--
+ * Copyright © 2025 Devin B. Royal.
+ * All Rights Reserved.
+-->
+</body>
+</html>
